@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snaventures — Destinations: Masai Mara, Lake Naivasha, Namanga</title>
+  <meta name="description" content="Detailed destination guides: Masai Mara, Lake Naivasha, and Namanga. Must-see attractions, sample itineraries, best time to visit and gallery for each location." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --safari-green: #2f5d43;
+      --sunset-orange: #e67a2e;
+      --muted: #6b6b6b;
+      --card-radius: 12px;
+    }
+    body{ font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; color:#222; background:#fbfbfb; }
+    .container-xl { max-width:1200px; }
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=e2c3a8b3f5e6b8e2ecfb0f7f3ae1aabb');
+      background-size: cover; background-position:center;
+      padding: 6rem 1rem;
+      border-radius: 12px;
+      color:#fff;
+      box-shadow: inset 0 0 80px rgba(0,0,0,0.25);
+    }
+    nav.navbar { background: rgba(255,255,255,0.95); box-shadow: 0 6px 18px rgba(16,24,40,0.04); }
+    .section-header { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .card-spot { border-radius: var(--card-radius); overflow:hidden; box-shadow: 0 8px 24px rgba(16,24,40,0.04); }
+    .gallery img { width:100%; height:160px; object-fit:cover; border-radius:8px; }
+    .itinerary-day { background:#fff; border-radius:10px; padding:12px; box-shadow: 0 6px 16px rgba(16,24,40,0.04); }
+    @media(max-width:768px){ .hero { padding:3rem 1rem; } .gallery img { height:120px; } }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-xl">
+      <a class="navbar-brand" href="index.html" style="font-weight:800; color:var(--safari-green);">Snaventures</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navD"> <span class="navbar-toggler-icon"></span> </button>
+      <div class="collapse navbar-collapse" id="navD">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container-xl">
+      <h1 style="font-size:2rem; font-weight:800;">Destinations</h1>
+      <p style="max-width:860px; color:rgba(255,255,255,0.95); margin-top:.5rem;">Explore our primary safari regions: Masai Mara for epic migrations, Lake Naivasha for intimate water-based wildlife encounters, and Namanga for cultural immersion and Amboseli extensions.</p>
+    </div>
+  </header>
+
+  <main class="container-xl mt-5">
+    <!-- Masai Mara -->
+    <section id="masai-mara" class="mb-5">
+      <div class="section-header mb-3">
+        <h2 style="font-weight:800;">Masai Mara</h2>
+        <a class="btn btn-outline-secondary" href="packages.html">See Mara Packages</a>
+      </div>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <img src="https://images.unsplash.com/photo-1543248939-1a9f8c9f8a8d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=320c8ae0c6f6f3b5f4b9c29f2e7d8a44" alt="Wide view of Masai Mara plains with grazing wildebeest" class="img-fluid card-spot">
+        </div>
+        <div class="col-lg-5">
+          <h4>Overview</h4>
+          <p class="text-muted">The Masai Mara is Kenya’s most iconic reserve — a mosaic of golden plains, acacia-dotted horizons and dramatic river crossings. It is famed for the Great Migration and dense concentrations of predators and plains game.</p>
+
+          <h5 class="mt-3">Key Attractions</h5>
+          <ul>
+            <li>Witness the Great Migration (July–October)</li>
+            <li>Big Five sightings with expert trackers</li>
+            <li>Hot-air balloon safaris at dawn</li>
+            <li>Private photographic hides and night safaris (where permitted)</li>
+          </ul>
+
+          <h5 class="mt-3">Sample Itinerary — 3-Day Masai Mara Luxury Safari</h5>
+          <div class="mt-2">
+            <div class="itinerary-day mb-2"><strong>Day 1:</strong> Transfer from Nairobi, evening game drive, luxury camp check-in and dinner under the stars.</div>
+            <div class="itinerary-day mb-2"><strong>Day 2:</strong> Full-day game drives with picnic lunch, optional hot-air balloon at sunrise (pre-book), cultural visit to a Maasai village.</div>
+            <div class="itinerary-day"><strong>Day 3:</strong> Morning game drive, return to Nairobi with a fond farewell.</div>
+          </div>
+
+          <h6 class="mt-3">Best Time to Visit</h6>
+          <p class="text-muted">July–October for the Great Migration; December–March still excellent for resident wildlife and pleasant weather.</p>
+        </div>
+      </div>
+
+      <div class="mt-4 gallery row g-3">
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1502136969935-8d8a9f51b2e2?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=9c0d3b0f2a9a9f3c8d2b6f1a2b3c4d5e" alt="Lioness resting in the Masai Mara"></div>
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1501706362039-c6e809f1e7fe?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=3b6f5b9b2b7c4e2f1a8d3b7e9f4f0e1c" alt="Great Migration wildebeest crossing a river"></div>
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1518199266797-8a1c6b64a347?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=6b82f56b2f4c9dfb1b9a7c5f4a3b2c1d" alt="Hot air balloon over Masai Mara at sunrise"></div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Lake Naivasha -->
+    <section id="lake-naivasha" class="my-5">
+      <div class="section-header mb-3">
+        <h2 style="font-weight:800;">Lake Naivasha</h2>
+        <a class="btn btn-outline-secondary" href="packages.html">See Lakes & Wildlife Combo</a>
+      </div>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5 order-lg-2">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=0b3b4a1a8f3e2f7b1f9d8a63f0c2d3a6" alt="Boat rides on Lake Naivasha at sunrise" class="img-fluid card-spot">
+        </div>
+        <div class="col-lg-7 order-lg-1">
+          <h4>Overview</h4>
+          <p class="text-muted">Lake Naivasha is a freshwater haven framed by papyrus and acacia. It is renowned for hippo congregations, a dazzling variety of waterbirds, and Crescent Island — where guided walks bring you close to wildlife.</p>
+
+          <h5 class="mt-3">Key Attractions</h5>
+          <ul>
+            <li>Early morning boat rides for hippo and bird watching</li>
+            <li>Crescent Island nature walk & photographic opportunities</li>
+            <li>Nearby Hell's Gate National Park for walking and rock climbing</li>
+            <li>Luxury lakeside lodges with serene sunset views</li>
+          </ul>
+
+          <h5 class="mt-3">Sample Itinerary — 2-Day Lake Naivasha Escape</h5>
+          <div class="mt-2">
+            <div class="itinerary-day mb-2"><strong>Day 1:</strong> Drive from Nairobi, lakeside lodge check-in, evening sundowner by the shore.</div>
+            <div class="itinerary-day mb-2"><strong>Day 2:</strong> Sunrise boat trip, guided walk on Crescent Island, optional transfer to Masai Mara or return to Nairobi.</div>
+          </div>
+
+          <h6 class="mt-3">Best Time to Visit</h6>
+          <p class="text-muted">Year-round; best birding during the dry season (June–October) and for comfortable temperatures December–March.</p>
+        </div>
+      </div>
+
+      <div class="mt-4 gallery row g-3">
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1504515872310-0f8b92a4b8f4?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=62d5c4b8b6e7a8f1c3d4e5f6a7b8c9d0" alt="Hippos in Lake Naivasha"></div>
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=8e9f0b1c3456fc2d1b0a9c8b7e6f5d4c" alt="Bird watching on Lake Naivasha"></div>
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1503264116251-35a269479413?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c" alt="Crescent Island walking tour"></div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Namanga -->
+    <section id="namanga" class="my-5">
+      <div class="section-header mb-3">
+        <h2 style="font-weight:800;">Namanga</h2>
+        <a class="btn btn-outline-secondary" href="packages.html">See Cultural Frontier Experience</a>
+      </div>
+
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <img src="https://images.unsplash.com/photo-1558981285-6cbe28d7f3d4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=c56f2b2f6c0f5b0d3f0f6a7b8d9e2c3d" alt="View of Mount Kilimanjaro from Namanga" class="img-fluid card-spot">
+        </div>
+        <div class="col-lg-5">
+          <h4>Overview</h4>
+          <p class="text-muted">Namanga sits on the Kenya–Tanzania border and offers cultural exchange, breathtaking views toward Mount Kilimanjaro, and convenient access to Amboseli. It is ideal for travelers seeking cultural authenticity and photographic landscapes.</p>
+
+          <h5 class="mt-3">Key Attractions</h5>
+          <ul>
+            <li>Local markets and cross-border cultural experiences</li>
+            <li>Scenic vistas of Mount Kilimanjaro</li>
+            <li>Access route for Amboseli National Park (optional extension)</li>
+            <li>Guided community visits and traditional crafts</li>
+          </ul>
+
+          <h5 class="mt-3">Sample Itinerary — 2-Day Cultural Frontier Experience</h5>
+          <div class="mt-2">
+            <div class="itinerary-day mb-2"><strong>Day 1:</strong> Arrive in Namanga, guided cultural walk, market visit and community dinner.</div>
+            <div class="itinerary-day"><strong>Day 2:</strong> Morning photography session of Kilimanjaro, optional transfer to Amboseli for wildlife viewing.</div>
+          </div>
+
+          <h6 class="mt-3">Best Time to Visit</h6>
+          <p class="text-muted">June–October for clear mountain views and dry conditions; December–March also comfortable with good visibility.</p>
+        </div>
+      </div>
+
+      <div class="mt-4 gallery row g-3">
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b" alt="Market scene in Namanga"></div>
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e" alt="Local artisans weaving crafts"></div>
+        <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f4e5d6c7b8a9d0c1e2f3a4b5c6d7e8f" alt="Viewpoint looking toward Mount Kilimanjaro"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container-xl mt-5 mb-4">
+    <div class="row">
+      <div class="col-md-8">
+        <div style="font-weight:800; color:var(--safari-green);">Snaventures</div>
+        <div class="mt-2 text-muted">Email: <a href="mailto:snaventuresa@gmail.com">snaventuresa@gmail.com</a></div>
+      </div>
+      <div class="col-md-4 text-md-end text-muted">© <span id="yr2"></span> Snaventures</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('yr2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
